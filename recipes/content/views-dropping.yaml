@@ -1,0 +1,16 @@
+id: VE-3
+slug: views-dropping
+name: "Views drop across the last 15 videos"
+plain: "The latest videos of the channel get far fewer views than the videos before them."
+offers: [youtube-video-editing]
+status: works
+cost_level: $
+needs_list: niche-channels
+hit_when:
+  uploaded_within_days: 30
+  subscribers_between: [1000, 500000]
+  latest_n: 5
+  previous_n: 10
+  median_drop_pct_at_least: 40
+  min_previous_median_views: 500
+why_now_hint: "Give the two medians, for example \"your last 5 videos get 1.3k views, and 3.5k before\"."

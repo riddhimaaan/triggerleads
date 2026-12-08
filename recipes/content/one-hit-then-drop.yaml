@@ -1,0 +1,15 @@
+id: TH-3
+slug: one-hit-then-drop
+name: "One video got many views, then views fell back"
+plain: "One recent video got 5 times the usual views. The videos after it got the usual views again."
+offers: [youtube-thumbnails]
+status: works
+cost_level: $
+needs_list: niche-channels
+fresh_within_days: 90
+hit_when:
+  subscribers_between: [1000, 500000]
+  last_n_videos: 20
+  spike_x_median_at_least: 5
+  after_spike_below_x_median: 1.5
+why_now_hint: "Name the video with many views. Ask what made it work."

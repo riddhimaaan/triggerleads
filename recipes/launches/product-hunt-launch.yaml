@@ -1,0 +1,16 @@
+id: CE-4
+slug: product-hunt-launch
+name: "Launched on Product Hunt"
+plain: "A B2B product launched on Product Hunt in the last 30 days."
+offers: [cold-email-agency]
+status: works
+cost_level: $
+fresh_within_days: 30
+hit_when:
+  feeds: [saas, sales, marketing]   # "b2b" is not a real category (it returns Notion templates)
+  launched_within_days: 30
+judge: true
+judge_rules:
+  - "Drop launches from big companies (for example Google, JetBrains and Qwen)."
+  - "Outbound tools can be leads, but they are also competitors. Keep them with a note."
+why_now_hint: "Launch traffic stops after a few days. Outbound email continues to bring customers."

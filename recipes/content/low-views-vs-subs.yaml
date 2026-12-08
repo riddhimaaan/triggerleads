@@ -1,0 +1,14 @@
+id: TH-1
+slug: low-views-vs-subs
+name: "Views under 10% of subscribers"
+plain: "The usual video on the channel gets fewer views than 10% of its subscribers."
+offers: [youtube-thumbnails]
+status: works
+cost_level: $
+needs_list: niche-channels
+hit_when:
+  uploaded_within_days: 30
+  subscribers_between: [5000, 500000]
+  last_n_long_videos: 10
+  median_views_below_pct_of_subs: 10
+why_now_hint: "Give the ratio, for example \"about 4% of your subscribers see each video\"."

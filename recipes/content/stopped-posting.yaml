@@ -1,0 +1,13 @@
+id: VE-2
+slug: stopped-posting
+name: "No new video for 3 or more weeks"
+plain: "A channel that posted often before has no new video for 3 to 8 weeks."
+offers: [youtube-video-editing]
+status: works
+cost_level: $
+needs_list: niche-channels
+hit_when:
+  last_upload_days_between: [21, 60]
+  min_uploads_in_90_days_before_gap: 4
+  subscribers_between: [1000, 500000]
+why_now_hint: "Say how many weeks since their last video. Be kind."

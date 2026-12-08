@@ -1,0 +1,16 @@
+id: TH-2
+slug: default-thumbnails
+name: "Plain thumbnails, or thumbnails with no common style"
+plain: "Several recent thumbnails are plain video frames, or they have no common style."
+offers: [youtube-thumbnails]
+status: works
+cost_level: $
+needs_list: niche-channels
+hit_when:
+  last_n_videos: 10
+  plain_frames_at_least: 3
+  or_no_common_style: true
+judge: true
+judge_rules:
+  - "A raw style on purpose (selfies, no text) is a weak lead alone. It is a strong lead together with another trigger."
+why_now_hint: "Name one thumbnail that does not sell its video well."

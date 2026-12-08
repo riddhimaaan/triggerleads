@@ -1,0 +1,16 @@
+id: WD-3
+slug: funded-on-wix-squarespace
+name: "Raised Series A+, but the site is still on Wix or Squarespace"
+plain: "The company raised money recently, but its website is still on Wix or Squarespace."
+offers: [web-design]
+status: works
+cost_level: $
+fresh_within_days: 30
+hit_when:
+  funding_rounds: ["Series A", "Series B"]
+  news_within_days: 30
+  site_built_on: [wix, squarespace]
+judge: true
+judge_rules:
+  - "The website must come from the news article or from a search that you confirmed. Never guess it from the name (augment.com can be a different company)."
+why_now_hint: "They have new money but an old site. Investors and new hires will look at it this month."

@@ -1,0 +1,13 @@
+id: WD-1
+slug: old-footer
+name: "Footer copyright 2 or more years old"
+plain: "The website footer still shows 2024 or earlier. Nobody changed the site for some time."
+offers: [web-design]
+status: works
+cost_level: $
+needs_list: business-websites
+hit_when:
+  copyright_year_at_most: current_minus_2
+  skip_if_year_written_by_javascript: true
+  skip_if_parked: true
+why_now_hint: "Mention the year in their footer. Do it lightly."

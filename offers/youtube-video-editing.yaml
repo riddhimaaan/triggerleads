@@ -1,0 +1,10 @@
+slug: youtube-video-editing
+name: YouTube video editing
+sheet_tab: Video editing
+triggers:
+  - content/new-channel-weekly
+  - content/stopped-posting
+  - content/views-dropping
+  - content/founder-video-no-youtube
+  - hiring/video-editor-job
+  - content/subscriber-milestone

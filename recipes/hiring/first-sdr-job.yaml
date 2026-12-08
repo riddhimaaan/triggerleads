@@ -1,0 +1,18 @@
+id: CE-1
+slug: first-sdr-job
+name: "Job post for a first SDR or BDR"
+plain: "A small company posted an SDR or BDR job in the last 14 days. Often it is their first sales hire."
+offers: [cold-email-agency]
+status: works
+cost_level: $
+fresh_within_days: 14
+hit_when:
+  search_terms: ["SDR", "BDR", "sales development representative", "business development representative", "founding SDR", "first SDR"]
+  posted_within_days: 14
+  company_staff_between: [5, 200]
+  hot_words: ["first sales", "founding sales", "first SDR", "build our outbound"]
+judge: true
+judge_rules:
+  - "Drop staffing firms, appointment-setting agencies and lead-gen agencies. They are competitors."
+  - "Drop companies with more than 200 staff. Most posts do not show the size. The reach step adds it."
+why_now_hint: "Offer to build pipeline before the new hire starts, or while the new hire learns the job."

@@ -1,0 +1,13 @@
+id: VE-1
+slug: new-channel-weekly
+name: "New YouTube channel that posts every week"
+plain: "A channel started in the last 90 days and already posts about one video each week."
+offers: [youtube-video-editing]
+status: works
+cost_level: $
+fresh_within_days: 90
+hit_when:
+  first_upload_within_days: 90
+  min_uploads_per_week: 1
+  min_subscribers: 500
+why_now_hint: "Say how fast they post for a new channel."

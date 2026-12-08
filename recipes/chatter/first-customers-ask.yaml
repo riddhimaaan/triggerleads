@@ -1,0 +1,17 @@
+id: CE-5
+slug: first-customers-ask
+name: "Founder asks how to get first customers"
+plain: "A founder asked in public how to get their first customers or leads."
+offers: [cold-email-agency]
+status: works
+cost_level: $
+fresh_within_days: 14
+hit_when:
+  searches: ['"how do I get my first"', '"struggling to get my first"', '"first customers"']
+  posted_within_days: 14
+  has_company_website: true
+judge: true
+judge_rules:
+  - "Drop threads with tips, people who sell growth help (competitors) and consumer apps."
+  - "Find the company website from the profile. If there is no website, there is no lead."
+why_now_hint: "First, reply to the question they asked."

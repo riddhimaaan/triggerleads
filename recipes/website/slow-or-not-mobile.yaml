@@ -1,0 +1,12 @@
+id: WD-2
+slug: slow-or-not-mobile
+name: "Slow on phones, or not made for phones"
+plain: "The site gets a score below 40 on the Google speed test for phones, or it has no setup for phones."
+offers: [web-design]
+status: works
+cost_level: $
+needs_list: business-websites
+hit_when:
+  mobile_pagespeed_below: 40
+  or_no_viewport_tag: true
+why_now_hint: "Give the score. Say what a slow site on phones costs them."

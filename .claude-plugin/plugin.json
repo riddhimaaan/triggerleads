@@ -1,0 +1,7 @@
+{
+  "name": "triggerleads",
+  "version": "0.1.0",
+  "description": "Finds buying triggers for your offer, each with a proof link and a date, and puts the leads in your Google Sheet. You use your own keys. Each run shows its cost first.",
+  "license": "MIT",
+  "keywords": ["leads", "buying-triggers", "sales", "outreach", "google-sheets"]
+}

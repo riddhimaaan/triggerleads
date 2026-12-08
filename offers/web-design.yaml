@@ -1,0 +1,9 @@
+slug: web-design
+name: Web design
+sheet_tab: Web design
+triggers:
+  - website/old-footer
+  - website/slow-or-not-mobile
+  - website/funded-on-wix-squarespace
+  - company-changes/rebrand
+  - website/coming-soon-page

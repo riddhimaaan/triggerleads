@@ -1,0 +1,16 @@
+id: VE-5
+slug: video-editor-job
+name: "Job post for a video editor"
+plain: "A business or creator posted a job for a video or YouTube editor in the last 14 days."
+offers: [youtube-video-editing]
+status: works
+cost_level: $
+fresh_within_days: 14
+hit_when:
+  search_terms: ["video editor", "youtube editor", "youtube video editor", "short form video editor"]
+  posted_within_days: 14
+judge: true
+judge_rules:
+  - "Drop staffing firms, agencies, studios, government, political campaigns and big media companies."
+  - "Use sense for job titles, not a word list. A YouTuber who hires a 'Creative Director' counts."
+why_now_hint: "Offer to do the editing while they hire, or in place of a hire."

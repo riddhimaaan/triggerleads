@@ -1,0 +1,19 @@
+id: CE-3
+slug: lookalike-domains
+name: "New lookalike sending domains"
+plain: "A company registered new domains like get{brand}.com or {brand}hq.com and set up email on them."
+offers: [cold-email-agency]
+status: works
+cost_level: $
+fresh_within_days: 30
+hit_when:
+  prefixes: [get, try, use, join, meet, hey, go, with, hello, team, mail, reach, contact, book, hi]
+  suffixes: [hq, app, mail, team, inc, labs, group, global, outreach, growth]
+  new_domain_has_mx: true
+  brand_domain_has_big_mail_provider: true
+  strong_if_lookalikes_at_least: 2
+judge: true
+judge_rules:
+  - "Drop wrong brand guesses, for example a real name that ends in 'group' or 'global'."
+  - "Lead-gen agencies buy domains for their clients. For them, the offer is 'do it better', not 'start'."
+why_now_hint: "New sending domains usually show that outbound email starts or grows."

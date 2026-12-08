@@ -1,0 +1,16 @@
+id: WD-4
+slug: rebrand
+name: "New name or new logo"
+plain: "The company announced a rebrand, a new name or a new logo in the last 60 days."
+offers: [web-design]
+status: needs_cleanup
+cost_level: $
+fresh_within_days: 60
+hit_when:
+  searches: ['"rebrands as"', '"unveils new name"', '"new brand identity"', '"new logo" company']
+  news_within_days: 60
+judge: true
+judge_rules:
+  - "Drop big brands, non-profits, sports teams, banks and government."
+  - "If the website already shows the new brand, the lead is weak."
+why_now_hint: "A new name needs a website, decks and email signatures that match."

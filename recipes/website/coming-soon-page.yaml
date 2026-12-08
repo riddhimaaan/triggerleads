@@ -1,0 +1,18 @@
+id: WD-5
+slug: coming-soon-page
+name: "\"Coming soon\" or waitlist page"
+plain: "A new domain is live, but it shows only a \"coming soon\" or \"join the waitlist\" page."
+offers: [web-design]
+status: works
+cost_level: $
+fresh_within_days: 30
+hit_when:
+  source: new-domains-daily
+  homepage_words_under: 250
+  soon_words: ["coming soon", "launching soon", "join the waitlist", "under construction", "get early access", "be the first to know", "stay tuned"]
+  split: {owner_made: strong, registrar_placeholder: weaker}
+judge: true
+judge_rules:
+  - "Many new domains are junk or not in English. Judge each one."
+  - "The owner is hard to find, because WHOIS is usually hidden. Expect many \"Not found\" contacts."
+why_now_hint: "They will launch soon and need a real website."

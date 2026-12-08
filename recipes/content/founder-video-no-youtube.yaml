@@ -1,0 +1,17 @@
+id: VE-4
+slug: founder-video-no-youtube
+name: "Founder posts videos on LinkedIn or X, but has no YouTube"
+plain: "A founder often posts videos of themselves on LinkedIn or X, but has no active YouTube channel."
+offers: [youtube-video-editing]
+status: works
+cost_level: $$
+fresh_within_days: 30
+hit_when:
+  native_videos_in_30_days_at_least: 2
+  youtube: none_or_inactive_90_days
+judge: true
+judge_rules:
+  - "Drop people who sell video editing or content services (competitors)."
+  - "Drop employees and coaches who call themselves founder but have no real company."
+  - "Make sure that the YouTube channel is the same person. Common names often match a different person."
+why_now_hint: "Name a recent video by its topic. Say that it can also go on YouTube."

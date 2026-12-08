@@ -1,0 +1,13 @@
+# Treg prices in USD, for each unit. The engine does not call an endpoint that is not in this file.
+# usd: the usual cost of one unit.  usd_max: the most one unit can cost (the spend limits use this).
+# hold_usd: the amount Treg holds before the call.
+provider: treg
+checked: 2026-12-08
+items:
+  anyapi.x.search.posts:              {unit: search, usd: 0.0004, usd_max: 0.002}   # receipts 8 Dec: 0.00039
+  scrapecreators.reddit.search.posts: {unit: search, usd: 0.00188}
+  harvestapi.linkedin.post.search:    {unit: page, usd: 0.002, usd_max: 0.004}     # receipts 8 Dec: 0.002; list 0.004
+  crustdata.people.search:            {unit: record, usd: 0.009}
+  getleadsio.people.decision_makers:  {unit: record, usd: 0.000855}
+  treg.people.email.find:             {unit: hit, usd: 0.00095, usd_max: 0.005}
+  filtrat.people.email.verify:        {unit: email, usd: 0.00018}

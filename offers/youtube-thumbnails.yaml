@@ -1,0 +1,8 @@
+slug: youtube-thumbnails
+name: YouTube thumbnails
+sheet_tab: Thumbnails
+triggers:
+  - content/low-views-vs-subs
+  - content/default-thumbnails
+  - content/one-hit-then-drop
+  - chatter/thumbnail-feedback-ask

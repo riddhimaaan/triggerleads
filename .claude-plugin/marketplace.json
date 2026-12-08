@@ -1,0 +1,7 @@
+{
+  "name": "triggerleads-marketplace",
+  "owner": { "name": "TriggerLeads" },
+  "plugins": [
+    { "name": "triggerleads", "source": "./" }
+  ]
+}

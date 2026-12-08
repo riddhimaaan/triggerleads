@@ -1,0 +1,9 @@
+slug: cold-email-agency
+name: Cold email agency
+sheet_tab: Cold email
+triggers:
+  - hiring/first-sdr-job
+  - company-changes/new-sales-leader
+  - domains/lookalike-domains
+  - launches/product-hunt-launch
+  - chatter/first-customers-ask

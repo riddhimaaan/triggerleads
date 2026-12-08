@@ -1,0 +1,17 @@
+id: CE-2
+slug: new-sales-leader
+name: "New VP Sales or Head of Growth"
+plain: "A person started as VP Sales, Head of Sales or Head of Growth in the last 90 days."
+offers: [cold-email-agency]
+status: needs_cleanup
+cost_level: $$
+fresh_within_days: 90
+hit_when:
+  titles: ["VP Sales", "VP of Sales", "Head of Sales", "Head of Growth"]
+  drop_titles: ["Sales Engineering", "Regional"]
+  started_within_days: 90
+  company_staff_between: [11, 200]
+judge: true
+judge_rules:
+  - "Check the real number of staff. The listed size can be very wrong (Cognition shows 51-200 staff, but it has about 750)."
+why_now_hint: "A new sales leader builds pipeline in the first 90 days."

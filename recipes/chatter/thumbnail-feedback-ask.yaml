@@ -1,0 +1,17 @@
+id: TH-4
+slug: thumbnail-feedback-ask
+name: "Asks for thumbnail feedback on X or Reddit"
+plain: "A creator asked in public which thumbnail is better, or asked for feedback on one."
+offers: [youtube-thumbnails]
+status: works
+cost_level: $
+fresh_within_days: 14
+hit_when:
+  searches: ['"which thumbnail"', '"thumbnail feedback"', '"rate my thumbnail"']
+  posted_within_days: 14
+  links_or_names_channel: true
+judge: true
+judge_rules:
+  - "About 60% of the results are thumbnail designers who show their work (competitors). Drop a person if the name or text says designer, strategist, client, DM me or commissions."
+  - "If the post does not link a channel, find the channel from the profile link."
+why_now_hint: "First, answer their question (which thumbnail and why). Then offer help."

@@ -1,0 +1,13 @@
+id: VE-6
+slug: subscriber-milestone
+name: "Just passed 10k or 100k subscribers"
+plain: "The channel just passed 10,000 or 100,000 subscribers."
+offers: [youtube-video-editing]
+status: works
+cost_level: $
+needs_list: niche-channels
+fresh_within_days: 30
+hit_when:
+  first_run_bands: [[10000, 11000], [100000, 105000]]
+  later_runs: crossed_since_last_saved_count
+why_now_hint: "Congratulate them on the new subscriber number."
